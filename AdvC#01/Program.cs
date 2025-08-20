@@ -14,8 +14,10 @@
             //} 
             #endregion
 
-          Range<int> range = new Range<int>(10, 20);
-            Console.WriteLine(range.IsInRange(15));
+            #region EX02
+            //Range<int> range = new Range<int>(10, 20);
+            //  Console.WriteLine(range.IsInRange(15)); 
+            #endregion
 
         }
     }
