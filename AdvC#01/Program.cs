@@ -4,13 +4,19 @@
     {
         static void Main(string[] args)
         {
-            int[] arr = { 9, 5, 14, 55, 23, 80 };
-            BubbleSort.Sort(arr);
-            foreach (int i in arr)
-            {
-                Console.Write($" {i}");
-                
-            }
+            #region EX01
+            //int[] arr = { 9, 5, 14, 55, 23, 80 };
+            //BubbleSort.Sort(arr);
+            //foreach (int i in arr)
+            //{
+            //    Console.Write($" {i}");
+
+            //} 
+            #endregion
+
+          Range<int> range = new Range<int>(10, 20);
+            Console.WriteLine(range.IsInRange(15));
+
         }
     }
 }
