@@ -4,7 +4,13 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            int[] arr = { 9, 5, 14, 55, 23, 80 };
+            BubbleSort.Sort(arr);
+            foreach (int i in arr)
+            {
+                Console.Write($" {i}");
+                
+            }
         }
     }
 }
